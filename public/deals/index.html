@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="ad.orientation" content="portrait">
+<meta name="ad.size" content="width=320,height=480">
+<title>McD_McDealsWeeks_AppInstall_DE_Week4_320x480</title>
+
+<style>
+html,body { width:100%;height:100%;margin:0;overflow:hidden;background:#dd2c39 }
+#stage { position:absolute;width:320px;height:480px;overflow:hidden;transform-origin:0 0;background:#dd2c39;cursor:pointer;isolation:isolate }
+.frame,.marks,.surface,.paper-face,.paper-back,.paper-move,.paper-mirror,.paper-ghost,.red-cover { position:absolute;inset:0;pointer-events:none }
+.frame { overflow:hidden;background:#dd2c39;visibility:hidden }
+.frame:first-child { visibility:visible }
+.marks { z-index:30 }
+.piece { position:absolute;display:block;pointer-events:none;user-select:none }
+.surface { z-index:20;overflow:hidden }
+.paper-back,.red-cover { display:none }
+.paper-mirror { transform-origin:0 0 }
+.paper-ghost { filter:grayscale(1);overflow:hidden }
+.paper-fill { position:absolute;inset:0 }
+.paper-grain { position:absolute;display:block }
+.red-cover { z-index:20;overflow:hidden }
+.opening [data-frame="1"] [data-role="lockup"],.opening [data-frame="1"] [data-role="copy"]{opacity:0}
+</style>
+</head>
+<body>
+<div id="stage" class="opening">
+<div class="frame" data-frame="1">
+<img class="piece" data-role="ground" style="left:0px;top:3px;width:320px;height:477px" width="320" height="477" src="images/bg_red.jpg" draggable="false" alt="">
+<img class="piece" data-role="header" style="left:0px;top:0px;width:320px;height:209px" width="320" height="209" src="images/paper_top.png" draggable="false" alt="">
+<img class="piece" data-role="lockup" style="left:31px;top:118px;width:257px;height:105px" width="257" height="105" src="images/lockup.png" draggable="false" alt="">
+<img class="piece" data-role="logo" style="left:130px;top:51px;width:60px;height:60px" width="60" height="60" src="images/logo.png" draggable="false" alt="">
+<img class="piece" data-role="copy" style="left:0px;top:259px;width:275px;height:192px" width="275" height="192" src="images/txt_dedeal_de.png" draggable="false" alt="">
+</div>
+<div class="frame" data-frame="2">
+<div class="piece" data-role="page" style="left:0px;top:0px;width:320px;height:480px;background:#f7f6f6"></div>
+<img class="piece" data-role="product1" style="left:0px;top:130px;width:320px;height:222px" width="320" height="222" src="images/prod_w4_a.png" draggable="false" alt="">
+<img class="piece" data-role="logo-small" style="left:261px;top:9px;width:50px;height:50px" width="50" height="50" src="images/logo_small.png" draggable="false" alt="">
+<img class="piece" data-role="price" style="left:32px;top:23px;width:198px;height:93px" width="198" height="93" src="images/price_w4.png" draggable="false" alt="">
+<img class="piece" data-role="strip" style="left:0px;top:352px;width:320px;height:128px" width="320" height="128" src="images/paper_bottom.png" draggable="false" alt="">
+<img class="piece" data-role="date" style="left:0px;top:390px;width:283px;height:69px" width="283" height="69" src="images/date_w4_de.png" draggable="false" alt="">
+<img class="piece" data-role="edge" style="left:0px;top:345px;width:320px;height:45px" width="320" height="45" src="images/edge_bottom.png" draggable="false" alt="">
+<img class="piece" data-role="roundel" style="left:5px;top:292px;width:118px;height:118px" width="118" height="118" src="images/badge_nurdiesewoche_de.png" draggable="false" alt="">
+</div>
+<div class="frame" data-frame="3">
+<img class="piece" data-role="ground" style="left:0px;top:3px;width:320px;height:477px" width="320" height="477" src="images/bg_red.jpg" draggable="false" alt="">
+<img class="piece" data-role="header" style="left:0px;top:0px;width:320px;height:209px" width="320" height="209" src="images/paper_top.png" draggable="false" alt="">
+<img class="piece" data-role="phone" style="left:133px;top:239px;width:157px;height:241px" width="157" height="241" src="images/phone_de.png" draggable="false" alt="">
+<img class="piece" data-role="legal" style="left:10px;top:461px;width:175px;height:12px" width="175" height="12" src="images/legal_de.png" draggable="false" alt="">
+<img class="piece" data-role="lockup" style="left:31px;top:118px;width:257px;height:105px" width="257" height="105" src="images/lockup.png" draggable="false" alt="">
+<img class="piece" data-role="logo" style="left:130px;top:51px;width:60px;height:60px" width="60" height="60" src="images/logo.png" draggable="false" alt="">
+</div>
+</div>
+<script src="../gsap.min.js"></script>
+<script src="banner.js"></script>
+</body>
+</html>

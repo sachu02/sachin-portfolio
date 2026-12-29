@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="ad.size" content="width=300,height=600">
+<title>McExtreme 300x600</title>
+<script type="text/javascript">var clickTag = "";</script>
+<script src="../gsap.min.js"></script>
+<style>
+html,body{margin:0;padding:0;width:100%;height:100%;overflow:hidden;background:transparent}
+#ad{position:absolute;top:0;left:0;width:300px;height:600px;overflow:hidden;cursor:pointer;visibility:hidden;background:#b5410f}
+#ad *{position:absolute;display:block}
+#bg{left:0;top:0;width:300px;height:600px}
+#fries{left:95px;top:366px;width:234px;height:234px}
+#logo{left:15px;top:66px;width:271px;height:82px}
+#logo img{left:0;top:0;width:271px;height:82px}
+#lfull{visibility:hidden}
+#arches{left:110px;top:77px;width:81px;height:72px}
+#name1{left:34px;top:108px;width:223px;height:126px}
+#burgerwrap{left:-6px;top:186px;width:250px;height:414px}
+#burger{left:0px;top:18px;width:250px;height:396px}
+#line{left:66px;top:163px;width:121px;height:26px}
+#tagwrap{left:33px;top:17px;width:66px;height:41px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 20px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 20px),transparent 100%)}
+#tagbrush{left:0px;top:0px;width:66px;height:41px}
+#tagword{left:42px;top:23px;width:48px;height:25px}
+#brushwrap{left:15px;top:309px;width:272px;height:78px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 44px),transparent 100%)}
+#brush{left:0px;top:0px;width:272px;height:78px}
+#hl1{left:47px;top:224px;width:197px;height:57px}
+#hl2{left:69px;top:269px;width:160px;height:54px}
+#hl3{left:45px;top:313px;width:215px;height:58px}
+#hl4{left:43px;top:362px;width:224px;height:59px}
+#click{left:0;top:0;width:300px;height:600px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <filter id="mb16" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="16 0"/></filter>
+  <filter id="mb13" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="13 0"/></filter>
+  <filter id="mb10_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="10.5 0"/></filter>
+  <filter id="mb8_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="8.5 0"/></filter>
+  <filter id="mb7" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="7 0"/></filter>
+  <filter id="mb5_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5.5 0"/></filter>
+  <filter id="mb4_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4.5 0"/></filter>
+  <filter id="mb3_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="3.5 0"/></filter>
+  <filter id="mb2_75" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2.75 0"/></filter>
+  <filter id="mb2" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2 0"/></filter>
+  <filter id="mb1_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.5 0"/></filter>
+  <filter id="mb1" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1 0"/></filter>
+  <filter id="mb0_5" x="-30%" y="0" width="160%" height="100%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="0.5 0"/></filter>
+</defs></svg>
+<div id="ad">
+  <img id="bg" src="images/bg.jpg" alt="">
+  <img id="name1" src="images/name.png" alt="PULLED PORK">
+  <div id="logo">
+    <img id="lmce" src="images/logo_mce.png" alt="">
+    <img id="ltreme" src="images/logo_treme.png" alt="">
+    <img id="lx1" src="images/logo_x1.png" alt="">
+    <img id="lx2" src="images/logo_x2.png" alt="">
+    <img id="lfull" src="images/logo.png" alt="McExtreme">
+  </div>
+  <img id="arches" src="images/arches.png" alt="McDonald's">
+  <div id="burgerwrap">
+    <canvas id="burger" width="500" height="792"></canvas>
+    <img id="line" src="images/line.png" alt="LASS SIE DIR NICHT ENTGEHEN">
+    <div id="tagwrap"><img id="tagbrush" src="images/tagbrush.png" alt=""></div>
+    <img id="tagword" src="images/tagword.png" alt="NEU">
+  </div>
+  <canvas id="fries" width="468" height="468"></canvas>
+  <div id="brushwrap"><img id="brush" src="images/brush.png" alt=""></div>
+  <img id="hl1" src="images/hl1.png" alt="CHAME">
+  <img id="hl2" src="images/hl2.png" alt="NUME">
+  <img id="hl3" src="images/hl3.png" alt="EXTREM">
+  <img id="hl4" src="images/hl4.png" alt="GNIESSE">
+  <div id="click"></div>
+</div>
+<script>
+(function () {
+  var ad = document.getElementById('ad');
+  document.getElementById('click').addEventListener('click', function () {  });
+
+  var cuts = ['burger', 'fries'], pending = 5;
+  function load(src, cb) { var i = new Image(); i.onload = cb; i.onerror = cb; i.src = src; return i; }
+  function done() { if (--pending === 0) ready(); }
+  var imgs = {
+    burger: { rgb: load('images/burger.jpg', done), m: load('images/burger_m.png', done) },
+    fries:  { rgb: load('images/fries.jpg', done),  m: load('images/fries_m.png', done) }
+  };
+  function paint(id) {
+    var c = document.getElementById(id), x = c.getContext('2d');
+    x.drawImage(imgs[id].m, 0, 0, c.width, c.height);
+    x.globalCompositeOperation = 'source-in';
+    x.drawImage(imgs[id].rgb, 0, 0, c.width, c.height);
+  }
+  function $(id) { return document.getElementById(id); }
+  if (document.readyState === 'complete') done(); else window.addEventListener('load', done);
+
+  // the X is two brush strokes: each is wiped on along its own direction (px in the logo's 271x82 box)
+  var TX = 89.96, TY = 77.06, UX = 0.5463, UY = -0.8376, NX = 0.8376, NY = 0.5463;
+  function pt(t, d) { return (TX + UX * t + NX * d).toFixed(2) + 'px ' + (TY + UY * t + NY * d).toFixed(2) + 'px'; }
+  function poly(a) { return 'polygon(' + a.join(',') + ')'; }
+
+  function ready() {
+    for (var k = 0; k < cuts.length; k++) paint(cuts[k]);
+    var logo = $('logo'), arches = $('arches'), burger = $('burgerwrap'), fries = $('fries'), brush = $('brushwrap'),
+        name = $('name1'), tag = $('tagwrap'), tagWord = $('tagword'),
+        mce = $('lmce'), treme = $('ltreme'), x1 = $('lx1'), x2 = $('lx2'), lfull = $('lfull'),
+        hl = [$('hl1'), $('hl2'), $('hl3'), $('hl4')],
+        // each stroke's wipe: closed and open shape, same four corners
+        s1a = poly([pt(-12, -45), pt(-12, 45), pt(-8, 45), pt(-8, -45)]),
+        s1b = poly([pt(-12, -45), pt(-12, 45), pt(96, 45), pt(96, -45)]),
+        s2a = poly([pt(-20, -36), pt(120, -36), pt(120, -30), pt(-20, -30)]),
+        s2b = poly([pt(-20, -36), pt(120, -36), pt(120, 32), pt(-20, 32)]);
+
+    // Fixed horizontal blurs share a geometric threshold between neighbouring levels.
+    var K = 2.2, LV = [16, 13, 10.5, 8.5, 7, 5.5, 4.5, 3.5, 2.75, 2, 1.5, 1, 0.5];
+    function edge(i) {
+      return i < LV.length - 1 ? Math.sqrt(LV[i] * LV[i + 1]) : 0.25;
+    }
+    function mb(n) { return { filter: n ? 'url(#mb' + String(n).replace('.', '_') + ')' : 'none' }; }
+    function land(el, at, D) {
+      var q = Math.pow(D, 0.2);
+      tl.set(el, mb(LV[0]), at)
+        .to(el, { x: 0, duration: 1, ease: 'power4.out', force3D: true }, at);
+      for (var i = 0; i < LV.length; i++) {
+        var r = Math.pow(12 * edge(i) / (K * q), 1.25);
+        tl.set(el, mb(LV[i + 1] || 0), at + 1 - Math.pow(r / D, 0.2));
+      }
+    }
+    function leave(el, at, X) {
+      tl.to(el, { x: X, duration: 0.5, ease: 'power3.in' }, at);
+      for (var i = LV.length - 1; i >= 0; i--) {
+        var p = Math.pow(7.5 * edge(i) / (K * Math.abs(X)), 1 / 3);
+        tl.set(el, mb(LV[i]), at + 0.5 * p);
+      }
+      tl.set(el, mb(0), at + 0.5);
+    }
+    // end headline: a line pops up into place
+    function pop(el, at) {
+      tl.to(el, { y: 0, scale: 1, duration: 0.42, ease: 'expo.out' }, at)
+        .to(el, { opacity: 1, duration: 0.12, ease: 'none' }, at);
+    }
+
+    // start states: frame 1 of the board (arches top, products off stage; the logo builds)
+    gsap.set(arches, { x: 100.75, y: -64.75, scale: 0.5882, transformOrigin: '50% 50%' });
+    gsap.set(logo, { scale: 1.05, transformOrigin: '50% 50%' });
+    gsap.set(mce, { x: -36, y: 2.96, opacity: 0 });
+    gsap.set(treme, { x: 36, y: -2.96, opacity: 0 });
+    gsap.set(x1, { clipPath: s1a });
+    gsap.set(x2, { clipPath: s2a });
+    gsap.set(burger, { x: 379, force3D: true });   // products keep their own layer: no re-snap when a move ends
+    gsap.set(fries, { x: -380, force3D: true });
+    gsap.set(name, { opacity: 0, y: 14, scale: 1.18, transformOrigin: '50% 60%' });
+    gsap.set(tag, { width: 0 });
+    gsap.set(tagWord, { opacity: 0, scale: 1.5, rotation: -5, transformOrigin: '50% 50%' });
+    gsap.set(brush, { width: 0 });
+    gsap.set([hl[0], hl[1], hl[3]], { opacity: 0, y: 14, scale: 1.18, transformOrigin: '50% 60%' });
+    gsap.set(hl[2], { opacity: 0, scale: 1.35, rotation: -4, transformOrigin: '50% 55%' });   // whole word inside the banner, on the stroke
+    ad.style.visibility = 'visible';
+
+    var tl = gsap.timeline();
+    // logo build: McE and treme close in along the baseline, the X is brushed on in two strokes, one soft settle
+    tl.to(mce, { x: 0, y: 0, duration: 0.45, ease: 'expo.out' }, 0.1)
+      .to(mce, { opacity: 1, duration: 0.15, ease: 'none' }, 0.1)
+      .to(treme, { x: 0, y: 0, duration: 0.45, ease: 'expo.out' }, 0.16)
+      .to(treme, { opacity: 1, duration: 0.15, ease: 'none' }, 0.16)
+      .fromTo(x1, { clipPath: s1a }, { clipPath: s1b, duration: 0.24, ease: 'power2.out' }, 0.44)
+      .fromTo(x2, { clipPath: s2a }, { clipPath: s2b, duration: 0.2, ease: 'power2.out' }, 0.62)
+      .to(logo, { scale: 1, duration: 0.5, ease: 'power2.out' }, 0.44)
+      .set(lfull, { visibility: 'visible' }, 0.96)
+      .set([mce, treme, x1, x2], { visibility: 'hidden' }, 0.96);
+    // burger whooshes in from the right and lands on its podium
+    land(burger, 1.0, 379);
+    pop(name, 1.45);
+    tl.to(tag, { width: 86, duration: 0.28, ease: 'power2.out' }, 1.95)
+      .to(tagWord, { opacity: 1, duration: 0.08, ease: 'none' }, 2.05)
+      .to(tagWord, { scale: 0.94, rotation: 0, duration: 0.18, ease: 'power3.in' }, 2.05)
+      .fromTo(tagWord, { scale: 0.94 }, { scale: 1, duration: 0.3, ease: 'back.out(2.5)', immediateRender: false }, 2.23);
+    // Fries cross in front of the brown podium.
+    land(fries, 2.7, 380);
+    // out: the two products whoosh off in opposite directions
+    leave(fries, 5.15, 420);
+    leave(burger, 5.25, -440);
+    tl.to(name, { opacity: 0, y: -10, scale: 0.94, duration: 0.2, ease: 'power2.in' }, 5.24);
+    // end lock-up - logo and arches glide into place
+    tl.to(logo, { x: -7.41, y: 96.98, rotation: 0.7, scale: 0.9305, duration: 0.7, ease: 'power3.inOut' }, 5.6)
+      .to(arches, { x: 0, y: 0, scale: 1, duration: 0.7, ease: 'power3.inOut' }, 5.7);
+    // End headline and feathered brush reveal.
+    pop(hl[0], 6.15);
+    pop(hl[1], 6.24);
+    tl.to(brush, { width: 316, duration: 0.45, ease: 'power2.out' }, 6.33)
+      .to(hl[2], { opacity: 1, duration: 0.12, ease: 'none' }, 6.5)
+      .to(hl[2], { scale: 0.95, rotation: 0, duration: 0.24, ease: 'power3.in' }, 6.5)
+      .fromTo(hl[2], { scale: 0.95 }, { scale: 1, duration: 0.36, ease: 'back.out(2.5)', immediateRender: false }, 6.74);
+    pop(hl[3], 6.66);
+  }
+})();
+</script>
+</body>
+</html>
